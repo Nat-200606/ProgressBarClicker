@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ProgressBarClicker:jar">
+    <output-path>$USER_HOME$/OneDrive/Área de Trabalho</output-path>
+    <root id="archive" name="ProgressBarClicker.jar">
+      <element id="module-output" name="ProgressBarClicker" />
+    </root>
+  </artifact>
+</component>
